@@ -30,7 +30,9 @@
 <img width="1002" height="647" alt="Screenshot 2026-12-02 152421" src="https://github.com/user-attachments/assets/8517b547-302a-4851-a232-ef653fc90585" />
 <img width="946" height="395" alt="Screenshot 2026-12-02 152855" src="https://github.com/user-attachments/assets/226efc2f-5c5f-420b-8004-526b7850c91e" />
 <img width="990" height="473" alt="Screenshot 2026-12-02 152547" src="https://github.com/user-attachments/assets/1e3053d8-24cb-43c6-85db-10fb00424755" />
-### Name: M Reshma
+ 
+ ### Name: M Reshma
 ### Register Number: 26018352
+
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
